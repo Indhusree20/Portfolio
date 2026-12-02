@@ -1,0 +1,466 @@
+export const RESUME_PATH = '/resume/Indhusree_M_Resume.pdf';
+
+export const PERSONAL_INFO = {
+  name: 'Indhusree M',
+  initials: 'IM',
+  title: 'AI & Data Science Engineer | Full-Stack Developer | Technology Enthusiast',
+  heroRoles: [
+    'AI & Data Science Engineer',
+    'Full-Stack Developer',
+    'Machine Learning Builder',
+    'Technology Enthusiast',
+  ],
+  heroTagline:
+    'Building intelligent solutions and meaningful digital experiences through technology, creativity, and continuous learning.',
+  location: 'Coimbatore, Tamil Nadu, India',
+  shortLocation: 'Coimbatore',
+  email: 'indhusreem2006@gmail.com',
+  // Transparent studio cutout portrait merged into the Hero 3D stage
+  profileImage: '/images/profile-cutout.png',
+  introduction:
+    'I am a passionate and aspiring technology enthusiast with a strong interest in software development, emerging technologies, and problem-solving. I enjoy exploring innovative ideas, building creative solutions, and continuously expanding my technical knowledge. I am driven by curiosity, creativity, and a commitment to learning. My goal is to leverage technology to solve real-world challenges while growing as a skilled professional and making a meaningful impact through my work.',
+  aboutHighlights: [
+    { label: 'Degree', value: 'B.Tech AI & DS' },
+    { label: 'Institution', value: 'KIT' },
+    { label: 'CGPA', value: '7.97' },
+    { label: 'Graduation', value: '2028' },
+    { label: 'Location', value: 'Coimbatore' },
+  ],
+  focusPillars: [
+    {
+      title: 'Artificial Intelligence & Data Science',
+      description:
+        'Applying machine learning, deep learning, NLP, generative AI, and data analysis to extract actionable insights and solve real-world problems.',
+    },
+    {
+      title: 'Full-Stack Software Engineering',
+      description:
+        'Architecting responsive React interfaces paired with Node.js, Express.js, REST APIs, and relational/NoSQL databases.',
+    },
+    {
+      title: 'Problem-Solving & Continuous Learning',
+      description:
+        'Practicing algorithmic thinking across coding platforms while exploring emerging technologies and building practical digital solutions.',
+    },
+  ],
+};
+
+export const NAVIGATION_ITEMS = [
+  { id: 'home', label: 'Home' },
+  { id: 'about', label: 'About' },
+  { id: 'education', label: 'Education' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'projects', label: 'Projects' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'achievements', label: 'Achievements' },
+  { id: 'certifications', label: 'Certifications' },
+  { id: 'contact', label: 'Contact' },
+];
+
+export const EDUCATION_DATA = [
+  {
+    id: 'kit-btech',
+    institution: 'Kalaignar Karunanidhi Institute of Technology',
+    shortName: 'KIT',
+    degree: 'B.Tech – Artificial Intelligence & Data Science',
+    period: '2024 – 2028',
+    status: 'Pre-final Year Student',
+    location: 'Coimbatore, Tamil Nadu, India',
+    cgpa: '7.97',
+    expectedGraduation: '2028',
+    focusAreas: [
+      'Artificial Intelligence',
+      'Data Science & Analytics',
+      'Machine Learning',
+      'Full-Stack Web Development',
+    ],
+  },
+];
+
+export const SKILL_CATEGORIES = [
+  {
+    id: 'languages',
+    title: 'Programming Languages',
+    accent: 'electric',
+    skills: [
+      { name: 'Python', iconKey: 'python' },
+      { name: 'Java', iconKey: 'java' },
+      { name: 'C', iconKey: 'c' },
+      { name: 'C++', iconKey: 'cpp' },
+      { name: 'JavaScript', iconKey: 'javascript' },
+    ],
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    accent: 'cyan',
+    skills: [
+      { name: 'HTML5', iconKey: 'html5' },
+      { name: 'CSS3', iconKey: 'css3' },
+      { name: 'React.js', iconKey: 'react' },
+    ],
+  },
+  {
+    id: 'backend',
+    title: 'Backend Development',
+    accent: 'violet',
+    skills: [
+      { name: 'Node.js', iconKey: 'nodejs' },
+      { name: 'Express.js', iconKey: 'express' },
+      { name: 'REST APIs', iconKey: 'api' },
+    ],
+  },
+  {
+    id: 'ai-ds',
+    title: 'AI & Data Science',
+    accent: 'electric',
+    skills: [
+      { name: 'Machine Learning', iconKey: 'ml' },
+      { name: 'Deep Learning', iconKey: 'dl' },
+      { name: 'Natural Language Processing (NLP)', iconKey: 'nlp' },
+      { name: 'Generative AI', iconKey: 'genai' },
+      { name: 'Data Analysis', iconKey: 'analysis' },
+    ],
+  },
+  {
+    id: 'databases',
+    title: 'Databases',
+    accent: 'cyan',
+    skills: [
+      { name: 'MySQL', iconKey: 'mysql' },
+      { name: 'MongoDB', iconKey: 'mongodb' },
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Developer Tools',
+    accent: 'violet',
+    skills: [
+      { name: 'Git', iconKey: 'git' },
+      { name: 'GitHub', iconKey: 'github' },
+      { name: 'VS Code', iconKey: 'vscode' },
+      { name: 'Jupyter Notebook', iconKey: 'jupyter' },
+    ],
+  },
+];
+
+export const PROJECTS_DATA = [
+  {
+    id: 'thari',
+    number: '01',
+    title: 'Thari – Jacquard Work Management Platform',
+    category: 'Full-Stack & Voice AI Platform',
+    summary:
+      'Bilingual digital platform modernizing traditional Jacquard work management by connecting Weavers, Jacquard Masters, and Administrators.',
+    description:
+      'Thari is a bilingual digital platform that modernizes traditional Jacquard work management by connecting Weavers, Jacquard Masters, and Administrators. It streamlines work requests, Master selection, service-based pricing, scheduling, and completion tracking through a centralized system. It also features Tamil and English voice assistance, Master performance analytics, and transparent payment management for efficient business operations.',
+    visualType: 'thari',
+    githubUrl: 'https://github.com/Indhusree20/Jacquard-Work',
+    liveDemoUrl: null,
+    keyFeatures: [
+      'Centralized platform connecting Weavers, Jacquard Masters, and Administrators',
+      'Streamlined work requests, Master selection, service-based pricing, scheduling, and completion tracking',
+      'Bilingual Tamil and English voice assistance powered by Speech Recognition & NLP',
+      'Master performance analytics and transparent payment management',
+      'Secure authentication with JWT and Google OAuth alongside SMTP notifications',
+    ],
+    techGroups: [
+      { label: 'Frontend', items: ['React.js', 'JavaScript', 'HTML5', 'CSS3'] },
+      { label: 'Backend & DB', items: ['Node.js', 'Express.js', 'PostgreSQL'] },
+      { label: 'Auth & Notifications', items: ['JWT', 'Google OAuth', 'SMTP'] },
+      { label: 'AI & Voice', items: ['Speech Recognition', 'NLP'] },
+      { label: 'Tools & Deployment', items: ['Git', 'GitHub', 'VS Code', 'Cloudflare Pages', 'Render'] },
+    ],
+    technologies: [
+      'React.js',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Node.js',
+      'Express.js',
+      'PostgreSQL',
+      'JWT',
+      'Google OAuth',
+      'Speech Recognition',
+      'NLP',
+      'SMTP',
+      'Cloudflare Pages',
+      'Render',
+    ],
+  },
+  {
+    id: 'living-city-digital-twin',
+    number: '02',
+    title: 'Living City Digital Twin',
+    category: 'Urban Visualization & Analytics',
+    summary:
+      'Web-based digital twin platform creating a digital representation of a city to visualize urban infrastructure and support smarter planning.',
+    description:
+      'Living City Digital Twin is a web-based platform that creates a digital representation of a city to visualize urban infrastructure, monitor city-related data, and support smarter urban planning and decision-making.',
+    visualType: 'city-twin',
+    githubUrl: 'https://github.com/Indhusree20/living-city-digital-twin',
+    liveDemoUrl: null,
+    keyFeatures: [
+      'Digital representation of urban infrastructure for interactive exploration',
+      'Real-time visual monitoring of city-related data with Recharts',
+      'Supports smarter urban planning and data-driven decision-making',
+      'Modular client-side routing and clean responsive interface built with Tailwind CSS',
+    ],
+    techGroups: [
+      { label: 'Core & UI', items: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'] },
+      { label: 'Build & Routing', items: ['Vite', 'React Router'] },
+      { label: 'Visualization & Icons', items: ['Recharts', 'Lucide React', 'React Icons'] },
+    ],
+    technologies: [
+      'React.js',
+      'JavaScript',
+      'HTML5',
+      'CSS3',
+      'Vite',
+      'Tailwind CSS',
+      'Recharts',
+      'Lucide React',
+      'React Icons',
+      'React Router',
+    ],
+  },
+  {
+    id: 'ai-cybersecurity',
+    number: '03',
+    title: 'AI-Powered Cybersecurity Attack Detection System',
+    category: 'Machine Learning & Security Analytics',
+    summary:
+      'Machine learning system using anomaly detection and threat classification to identify suspicious activity patterns and security risks.',
+    description:
+      'Developed a machine learning-based system to identify suspicious activities and detect potential cybersecurity threats. Implemented anomaly detection and threat classification techniques to analyze activity patterns and identify security risks. Generated threat insights to support security monitoring and help users understand potential cyberattacks.',
+    visualType: 'cybersecurity',
+    githubUrl: 'https://github.com/Indhusree20/AI-cyber-',
+    liveDemoUrl: null,
+    keyFeatures: [
+      'Identifies suspicious activity patterns and potential cybersecurity threats',
+      'Anomaly detection using Isolation Forest and classification via Random Forest & Decision Tree',
+      'Data preprocessing and pattern analysis with Pandas and NumPy',
+      'Visual threat insights using Matplotlib and Seaborn to aid security monitoring',
+    ],
+    techGroups: [
+      { label: 'Programming & ML', items: ['Python', 'Scikit-learn'] },
+      { label: 'ML Algorithms', items: ['Isolation Forest', 'Random Forest', 'Decision Tree'] },
+      { label: 'Data & Visualization', items: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn'] },
+      { label: 'Environment', items: ['Jupyter Notebook', 'Google Colab'] },
+    ],
+    technologies: [
+      'Python',
+      'Scikit-learn',
+      'Pandas',
+      'NumPy',
+      'Matplotlib',
+      'Seaborn',
+      'Isolation Forest',
+      'Random Forest',
+      'Decision Tree',
+      'Jupyter Notebook',
+      'Google Colab',
+    ],
+  },
+];
+
+export const EXPERIENCE_DATA = [
+  {
+    id: 'nxtlogic-ds-intern',
+    role: 'Data Science Intern',
+    organization: 'Nxtlogic Software Solutions',
+    duration: '18 May 2026 – 18 June 2026',
+    type: 'Internship Training Experience in Data Science',
+    credential: 'Certificate of Merit',
+    regNo: '711254BAD059',
+    certificateImage: '/certificates/nxtlogic-internship.jpg',
+    highlights: [
+      'Completed hands-on Data Science internship training covering data collection, cleaning, and exploratory data analysis.',
+      'Gained practical exposure to Python-based data analysis tools and foundational AI/ML concepts.',
+      'Worked on data visualization and interpretation using real-world datasets and earned a Certificate of Merit.',
+    ],
+  },
+];
+
+export const ACHIEVEMENTS_DATA = [
+  {
+    id: 'project-expo-26',
+    awardTitle: "FIRST PRIZE – PROJECT EXPO '26",
+    event: "KITE FUSION X '26",
+    institution: 'KGiSL Institute of Technology, Coimbatore',
+    date: '27 March 2026',
+    organizedBy: 'ISTE Student Chapter',
+    description: 'Won First Prize in the Project Expo competition.',
+    certificateImage: '/achievements/kite-fusion-certificate.jpg',
+    gallery: [
+      {
+        id: 'kite-cert',
+        title: "Certificate of Appreciation — Project Expo '26",
+        caption: 'First Prize certificate awarded at KGiSL Institute of Technology',
+        image: '/achievements/kite-fusion-certificate.jpg',
+        issuer: "KITE FUSION X '26 · ISTE Student Chapter",
+        date: '27 March 2026',
+      },
+      {
+        id: 'kite-stage',
+        title: 'First Prize Award Ceremony',
+        caption: "Receiving First Prize trophies & certificates on stage at KITE FUSION X '26",
+        image: '/achievements/kite-fusion-stage.jpg',
+        issuer: 'KGiSL Institute of Technology, Coimbatore',
+        date: '27 March 2026',
+      },
+      {
+        id: 'kite-trophies',
+        title: 'Winning Trophies & Certificates',
+        caption: "Project Expo '26 First Prize trophies alongside official certificates",
+        image: '/achievements/kite-fusion-trophies.jpg',
+        issuer: "KITE FUSION X '26",
+        date: '27 March 2026',
+      },
+      {
+        id: 'kite-demo',
+        title: 'Project Evaluation & Presentation',
+        caption: "Presenting our solution to the judging panel during Project Expo '26",
+        image: '/achievements/kite-fusion-presentation.jpg',
+        issuer: "KITE FUSION X '26",
+        date: '27 March 2026',
+      },
+      {
+        id: 'kit-stage',
+        title: 'Institutional Recognition at KIT',
+        caption: 'Receiving award & Certificate of Appreciation on stage at KIT, Coimbatore',
+        image: '/achievements/kit-award-stage.jpg',
+        issuer: 'Kalaignar Karunanidhi Institute of Technology',
+        date: '2026',
+      },
+    ],
+  },
+];
+
+export const CERTIFICATIONS_DATA = [
+  {
+    id: 'aws-cloud-practitioner',
+    title: 'AWS Cloud Practitioner Essentials',
+    issuer: 'Amazon Web Services',
+    shortIssuer: 'AWS',
+    completedDate: '20 June 2026',
+    issuerKey: 'aws',
+    category: 'Cloud Computing',
+    certificateImage: '/certificates/aws-cloud-practitioner.jpg',
+    credentialId: null,
+    verifyUrl: null,
+  },
+  {
+    id: 'mongodb-rag',
+    title: 'Building RAG Apps Using MongoDB',
+    issuer: 'MongoDB',
+    shortIssuer: 'MongoDB',
+    completedDate: '7 July 2026',
+    issuerKey: 'mongodb',
+    category: 'Generative AI & Databases',
+    certificateImage: '/certificates/mongodb-rag.jpg',
+    credentialId: 'Credly Badge',
+    verifyUrl: 'https://www.credly.com/badges/f6f8065c-37f4-4314-9968-d9e74048ce9e',
+  },
+  {
+    id: 'cisco-data-analytics',
+    title: 'Data Analytics Essentials',
+    issuer: 'Cisco Networking Academy',
+    shortIssuer: 'Cisco',
+    completedDate: '3 June 2026',
+    issuerKey: 'cisco',
+    category: 'Data Analytics',
+    certificateImage: '/certificates/cisco-data-analytics.jpg',
+    credentialId: '19fc040f-a542-4417-9014-3c823cb05d00',
+    verifyUrl: null,
+  },
+  {
+    id: 'codechef-500',
+    title: 'CodeChef – 500 Difficulty Rating Certificate',
+    issuer: 'CodeChef',
+    shortIssuer: 'CodeChef',
+    completedDate: '27 January 2026',
+    issuerKey: 'codechef',
+    category: 'Competitive Programming',
+    certificateImage: '/certificates/codechef-500.jpg',
+    credentialId: 'f20c2fa',
+    verifyUrl: 'https://www.codechef.com/certificates/verify',
+  },
+  {
+    id: 'simplilearn-mongodb',
+    title: 'Introduction to MongoDB',
+    issuer: 'Simplilearn',
+    shortIssuer: 'Simplilearn',
+    completedDate: '18 January 2026',
+    issuerKey: 'simplilearn',
+    category: 'Databases',
+    certificateImage: '/certificates/simplilearn-mongodb.jpg',
+    credentialId: '9728502',
+    verifyUrl: null,
+  },
+  {
+    id: 'coursera-responsive-web',
+    title: 'Responsive Website Basics: Code with HTML, CSS, and JavaScript',
+    issuer: 'University of London, Coursera',
+    shortIssuer: 'University of London · Coursera',
+    completedDate: '20 May 2025',
+    issuerKey: 'coursera',
+    category: 'Frontend Web Development',
+    certificateImage: '/certificates/coursera-responsive-web.jpg',
+    credentialId: 'N0Z3AWKMXWMJ',
+    verifyUrl: 'https://coursera.org/verify/N0Z3AWKMXWMJ',
+  },
+];
+
+export const CODING_PROFILES = [
+  {
+    id: 'github',
+    name: 'GitHub',
+    handle: '@Indhusree20',
+    url: 'https://github.com/Indhusree20',
+    description: 'Open-source repositories, full-stack web apps, and machine learning projects.',
+    highlights: ['Full-Stack & AI Repositories'],
+    iconKey: 'github',
+    accent: 'from-[#3B82F6]/20 to-[#22D3EE]/10',
+  },
+  {
+    id: 'linkedin',
+    name: 'LinkedIn',
+    handle: 'in/indhu-m-',
+    url: 'https://www.linkedin.com/in/indhu-m-/',
+    description: 'Academic journey, technical milestones, certifications, and professional network.',
+    highlights: ['KIT · B.Tech AI & DS'],
+    iconKey: 'linkedin',
+    accent: 'from-[#3B82F6]/25 to-[#8B5CF6]/15',
+  },
+  {
+    id: 'leetcode',
+    name: 'LeetCode',
+    handle: 'kit24bad059',
+    url: 'https://leetcode.com/u/kit24bad059',
+    description: 'Data structures, algorithms, and consistent problem-solving practice.',
+    highlights: ['Max Rating: 1588', '500+ Solved', 'Top 30.7%'],
+    iconKey: 'leetcode',
+    accent: 'from-[#F59E0B]/20 to-[#8B5CF6]/10',
+  },
+  {
+    id: 'codechef',
+    name: 'CodeChef',
+    handle: 'sree_indhu',
+    url: 'https://www.codechef.com/users/sree_indhu',
+    description: 'Competitive programming challenges and contest ratings.',
+    highlights: ['2 Star', 'Max Rating: 1482', '500+ Solved'],
+    iconKey: 'codechef',
+    accent: 'from-[#8B5CF6]/20 to-[#3B82F6]/10',
+  },
+  {
+    id: 'codolio',
+    name: 'Codolio',
+    handle: 'Indhusree',
+    url: 'https://codolio.com/profile/Indhusree',
+    description: 'Unified coding portfolio aggregating problem-solving consistency across platforms.',
+    highlights: ['1100+ Solved', '111 Contests'],
+    iconKey: 'codolio',
+    accent: 'from-[#22D3EE]/20 to-[#3B82F6]/10',
+  },
+];
